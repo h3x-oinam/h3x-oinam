@@ -6,7 +6,7 @@
 
 I build web, mobile and intelligent systems at the intersection of software engineering, design and human curiosity.
 
-[Portfolio](https://github.com/h3x-oinam/h3x-portfolio) · [Repositories](https://github.com/h3x-oinam?tab=repositories) · [Email](mailto:oinam.labs@gmail.com)
+[Portfolio](https://github.com/h3x-oinam/h3x-portfolio) · [Repositories](https://github.com/h3x-oinam?tab=repositories) · [Email](mailto:oinam.labs@gmail.com) · [Telegram](https://t.me/h3xoinam) · [X](https://x.com/h3x_oinam)
 
 ## 01 / Selected work
 
