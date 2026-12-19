@@ -1,6 +1,6 @@
 ![The Intelligence Atelier — a monochrome pixel-art workspace overlooking a rainy city](./assets/h3x-overview-banner.webp)
 
-# H3X Oinam
+# Oliver Oinam
 
 **Self-taught builder. AI-native by practice.**
 
