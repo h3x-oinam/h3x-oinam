@@ -10,7 +10,6 @@ I build web, mobile and intelligent systems at the intersection of software engi
 
 ## 01 / Selected work
 
-- **[TAC-Xpress](https://tacservice.in/track)** — Logistics operations, invoicing and consignment tracking. `Production`
 - **LYK** — Cross-platform mobile application engineering.
 - **Core OS / Learning** — AI-assisted learning and interactive computing.
 - **[H3X Portfolio](https://github.com/h3x-oinam/h3x-portfolio)** — Terminal Noir digital identity and creative engineering. `Public repository`
